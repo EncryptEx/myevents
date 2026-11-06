@@ -471,5 +471,22 @@
         "lng": 18.0681202
       }
     }
+  },
+  {
+    "name": "Build with Cloudflare Stockholm 2026",
+    "description": "We built an AI support agent to help tame Coretours' Zendesk inbox: Clef triages tickets, Cloudflare Workers and Workflows bring together website knowledge, booking details and customer history, and AI drafts a grounded reply. When it gets stuck, it asks a human instead of guessing; a human always reviews and sends the final answer. We took 1st place at Build with Cloudflare Stockholm!",
+    "winner_text": "1º PLACE",
+    "start_date": "03-11-2026 2:30 PM",
+    "end_date": "03-11-2026 7:30 PM",
+    "main_url": "https://build-stockholm.events-cloudflare.com/rsvp/",
+    "project_url": "https://coretours-support-story.woollybass129.chatgpt.site/",
+    "photo_url": "./static/img/cloudflare.svg",
+    "geometry": {
+      "type": "Point",
+      "coordinates": {
+        "lat": 59.3340293,
+        "lng": 18.0662579
+      }
+    }
   }
 ]

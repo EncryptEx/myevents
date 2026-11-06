@@ -38,7 +38,12 @@ function linksFor(event: EventRecord, kind: EventSectionKind): EventLink[] {
   }
 
   if (kind === "attended" && event.project_url) {
-    links.push({ href: event.project_url, icon: "/static/img/github.svg", alt: "github logo" });
+    const isGitHub = /^https?:\/\/(?:www\.)?github\.com(?:\/|$)/i.test(event.project_url);
+    links.push({
+      href: event.project_url,
+      icon: isGitHub ? "/static/img/github.svg" : "/static/img/earth-americas-solid.svg",
+      alt: isGitHub ? "github logo" : "project website",
+    });
   }
 
   if ((kind === "mentored" || kind === "competitions") && event.extra_url) {
