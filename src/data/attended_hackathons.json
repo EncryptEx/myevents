@@ -488,5 +488,20 @@
         "lng": 18.0662579
       }
     }
+  },
+  {
+    "name": "Ship your app on European Kubernetes",
+    "description": "Hands-on evening with Platform Engineering Stockholm, UpCloud, Ankra and Estrad at Sankt Eriksplan. I brought a laptop and shipped an app onto UpCloud-managed European Kubernetes; by the live board, 14 apps were running on their own HTTPS addresses.",
+    "start_date": "24-11-2026 5:00 PM",
+    "end_date": "24-11-2026 9:30 PM",
+    "main_url": "https://luma.com/fsz32qu8",
+    "photo_url": "./static/img/ship-european-kubernetes.jpg",
+    "geometry": {
+      "type": "Point",
+      "coordinates": {
+        "lat": 59.3367412,
+        "lng": 18.0338667
+      }
+    }
   }
 ]
